@@ -1,0 +1,14 @@
+# Excludes the heavy library folders (essential!)
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Excludes compiled web pages
+frontend/dist/
+frontend/build/
+
+# Excludes your local product database (keeps your data private)
+backend/db.json
+
+# Excludes temporary system files
+.DS_Store
